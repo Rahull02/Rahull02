@@ -1,14 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=009688&height=250&section=header&text=Rahul%20Shiyani&fontSize=70&fontAlignY=35&animation=fadeIn&desc=Engineering%20Scalable%20AI%20%26%20Web%20Solutions&descAlignY=60&descAlign=50" width="100%"/>
-</div>
-
-<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=009688&height=250&section=header&text=Rahul%20Shiyani&fontSize=70&animation=fadeIn" width="100%"/>
+  
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=2ECC71&center=true&vCenter=true&width=500&lines=Software+Engineer+;AI+%2F+ML+Architect;Full+Stack+Developer+(MERN);Android+Engineering+Specialist" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=2ECC71&center=true&vCenter=true&width=500&lines=Software+Engineer;AI/ML+Architect;Full+Stack+Developer" alt="Typing SVG" />
   </a>
-</div>
 
-<div align="center">
   <img src="https://komarev.com/ghpvc/?username=Rahull02&label=Profile%20Views&color=0e75b6&style=flat" alt="Rahull02" />
 </div>
 
