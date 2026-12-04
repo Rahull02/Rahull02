@@ -9,16 +9,6 @@
 <br/>
 <br/>
 
-<a href="https://rahulshiyani.me">
-  <img src="https://img.shields.io/badge/Portfolio-rahulshiyani.me-0B1732?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/rahulshiyani/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0B1732?style=for-the-badge" alt="LinkedIn" />
-</a>
-<a href="mailto:rahulshiyani1@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say_hello-0B1732?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
-</a>
-
 </div>
 
 <br/>
@@ -232,18 +222,6 @@ My work spans **full-stack product development, applied AI and machine learning,
 
 Product development, AI and machine learning, data-intensive systems, and platform work.<br/>
 Based in Canada, happy with remote teams, and open to relocating.
-
-<br/>
-
-<a href="https://rahulshiyani.me">
-  <img src="https://img.shields.io/badge/Portfolio-0B1732?style=for-the-badge&logo=vercel&logoColor=38BDF8" />
-</a>
-<a href="https://www.linkedin.com/in/rahulshiyani/">
-  <img src="https://img.shields.io/badge/LinkedIn-0B1732?style=for-the-badge" />
-</a>
-<a href="mailto:rahulshiyani1@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0B1732?style=for-the-badge&logo=gmail&logoColor=38BDF8" />
-</a>
 
 </div>
 
